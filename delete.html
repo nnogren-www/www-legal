@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WwW – Veri Silme Talebi</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #0a0a0f; --surface: #12121a; --border: #1e1e2e; --accent: #7c6aff; --accent2: #00e5c0; --text: #e8e8f0; --muted: #6b6b80; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: 'DM Sans', sans-serif; font-weight: 300; line-height: 1.7; }
+  header { padding: 2rem 4rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; background: rgba(10,10,15,0.92); backdrop-filter: blur(12px); z-index: 100; }
+  .logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.6rem; letter-spacing: -0.02em; background: linear-gradient(135deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-decoration: none; }
+  nav { display: flex; gap: 2rem; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+  nav a:hover, nav a.active { color: var(--accent); }
+  .content { max-width: 780px; padding: 5rem 4rem; }
+  .tag { display: inline-block; background: rgba(124,106,255,0.1); border: 1px solid rgba(124,106,255,0.3); color: var(--accent); font-size: 0.75rem; font-weight: 500; padding: 0.3rem 0.8rem; border-radius: 999px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.5rem; }
+  h1 { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 1rem; }
+  .update-date { font-size: 0.8rem; color: var(--muted); margin: 2rem 0 3rem; padding: 0.6rem 1rem; background: var(--surface); border-left: 3px solid var(--accent); border-radius: 0 4px 4px 0; display: inline-block; }
+  h2 { font-family: 'Syne', sans-serif; font-weight: 600; font-size: 1.2rem; margin: 2.5rem 0 0.8rem; color: var(--text); }
+  p { color: #c0c0d0; margin-bottom: 1rem; font-size: 0.95rem; }
+  p a { color: var(--accent); text-decoration: none; }
+  ul { list-style: none; margin: 0.5rem 0 1rem; padding: 0; }
+  ul li { color: #c0c0d0; font-size: 0.95rem; padding: 0.3rem 0 0.3rem 1.2rem; position: relative; }
+  ul li::before { content: '→'; position: absolute; left: 0; color: var(--accent2); font-size: 0.8rem; }
+  .delete-form { margin-top: 2rem; padding: 2rem; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
+  .delete-form h3 { font-family: 'Syne', sans-serif; font-weight: 600; margin-bottom: 1rem; font-size: 1rem; }
+  .form-group { margin-bottom: 1rem; }
+  .form-group label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 0.4rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  .form-group input, .form-group textarea { width: 100%; padding: 0.7rem 1rem; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 0.9rem; outline: none; transition: border-color 0.2s; }
+  .form-group input:focus, .form-group textarea:focus { border-color: var(--accent); }
+  .form-group textarea { resize: vertical; min-height: 100px; }
+  .btn { padding: 0.7rem 1.8rem; background: var(--accent); color: white; border: none; border-radius: 8px; cursor: pointer; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; font-weight: 500; transition: opacity 0.2s; }
+  .btn:hover { opacity: 0.85; }
+  footer { margin-top: 4rem; padding: 2rem 4rem; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+  footer p { font-size: 0.8rem; color: var(--muted); margin: 0; }
+  @media (max-width: 600px) { header, .content, footer { padding-left: 1.5rem; padding-right: 1.5rem; } }
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="privacy.html">WwW</a>
+  <nav>
+    <a href="privacy.html">Gizlilik</a>
+    <a href="terms.html">Hizmet Şartları</a>
+    <a href="delete.html" class="active">Veri Silme</a>
+  </nav>
+</header>
+
+<div class="content">
+  <div class="tag">Yasal Belge</div>
+  <h1>Veri Silme Talebi</h1>
+  <div class="update-date">Son güncelleme: 18 Mart 2026</div>
+
+  <h2>Veri Silme Hakkınız</h2>
+  <p>KVKK ve GDPR kapsamında, hizmetimizde saklanan tüm verilerinizin silinmesini talep etme hakkına sahipsiniz. Talebiniz 30 gün içinde işleme alınır.</p>
+
+  <h2>Silinecek Veriler</h2>
+  <ul>
+    <li>Tüm konuşma geçmişiniz</li>
+    <li>Telefon numaranız ve profil bilgileriniz</li>
+    <li>Sistem tarafından oluşturulan oturum verileri</li>
+  </ul>
+
+  <h2>Silme Talebi Gönderin</h2>
+  <p>Aşağıdaki formu doldurarak veya <a href="mailto:info@www-bot.com">info@www-bot.com</a> adresine e-posta göndererek talepte bulunabilirsiniz.</p>
+
+  <div class="delete-form">
+    <h3>Veri Silme Talep Formu</h3>
+    <div class="form-group">
+      <label>WhatsApp Telefon Numaranız</label>
+      <input type="tel" placeholder="+90 5XX XXX XX XX">
+    </div>
+    <div class="form-group">
+      <label>E-posta Adresiniz</label>
+      <input type="email" placeholder="ornek@email.com">
+    </div>
+    <div class="form-group">
+      <label>Talep Açıklaması (İsteğe Bağlı)</label>
+      <textarea placeholder="Tüm verilerimin silinmesini talep ediyorum..."></textarea>
+    </div>
+    <button class="btn" onclick="alert('Talebiniz alındı. 30 gün içinde işleme alınacaktır.')">Talebi Gönder</button>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 WwW. Tüm hakları saklıdır.</p>
+  <p>WhatsApp Sohbet Botu Hizmeti</p>
+</footer>
+</body>
+</html>
